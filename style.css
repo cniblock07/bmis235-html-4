@@ -16,3 +16,6 @@ html[data-template] main a:not(.btn),html[data-template] footer a{color:var(--sq
 
 /* Keep the page visible while previewing a template. */
 .template-dialog[open]{position:fixed;inset:80px 12px auto auto;margin:0;z-index:1000;width:min(360px,94vw);max-height:calc(100dvh - 100px);box-shadow:0 12px 40px #0005}.template-dialog .template-grid{gap:8px}.template-dialog .template-preview{min-height:78px}.template-dialog .preview-hero{font-size:12px}@media(max-width:600px){.template-dialog[open]{inset:auto 0 0;margin:0 auto;width:100%;max-height:44dvh;border-radius:16px 16px 0 0;padding:12px}.template-dialog .template-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Consistent StudyQuest typography and geometry across templates. */
+html[data-template] body{font:16px system-ui,sans-serif}html[data-template] .card{border-radius:18px}html[data-template] .hero{border-radius:24px}html[data-template] button,html[data-template] .btn,html[data-template] input,html[data-template] textarea,html[data-template] select{border-radius:10px}html[data-template="arcade"] h1{text-transform:none;letter-spacing:normal}html[data-template] .template-preview{font-family:system-ui,sans-serif;border-radius:12px}html[data-template] .preview-tiles span{border-radius:8px}html[data-template] .preview-action{border-radius:5px}
